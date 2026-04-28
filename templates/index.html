@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python LogicLab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+</head>
+<body>
+    
+    <header>
+        <h1>Python LogicLab 🐍</h1>
+        <p>Aprenda Lógica de programação com Python de forma simples e interativa</p>
+    </header>
+
+    <section class="formulario">
+        <h2>Teste sua lógica</h2>
+        <form method="POST">
+            <input type="number" name="idade" placeholder="Digite sua idade" required>
+            <button type="submit">Verificar</button>
+        </form>
+
+        {% if resultado %}
+           <p class="resultado">{{resultado}}</p>
+        {% endif %}
+
+        {% if erro %}
+            <p class="erro">{{ erro }}</p>
+        {% endif %}
+    </section>
+
+    <main>
+        <section class="intro">
+            <h2>O que voce vai aprender?</h2>
+            <p>
+                Neste projeto, você irá aprender os principais conceitos de lógica de progrmação como variáveis, condições, laços, funções e listas.
+            </p>
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Variáveis</h3>
+                <p>Aprenda a guardar informações na memória.</p>
+            </div>
+
+            <div class="card">
+                <h3>condições</h3>
+                <p>Use if, elif e else para tomar decisões.</p>
+            </div>
+
+            <div class="card">
+                <h3>Laços</h3>
+                <p>Repita comandos usando for e while.</p>
+            </div>
+
+            <div class="card">
+                <h3>funções</h3>
+                <p>Crie blocos de código reutilizáveis</p>
+            </div>
+
+            <div class="card">
+                <h3>Listas</h3>
+                <p>Armazene vários valores em uma única estrutura.</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
